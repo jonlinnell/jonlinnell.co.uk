@@ -1,7 +1,7 @@
 const config = {
   poweredByHeader: false,
   images: {
-    domains: ["localhost", "via.placeholder.com", "jonlinnell.co.uk"],
+    domains: ["localhost", "via.placeholder.com", "jonlinnell.co.uk", "coverartarchive.org"],
   },
 };
 
