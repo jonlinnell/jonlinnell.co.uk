@@ -1,9 +1,9 @@
 ---
-title: “Look around you — do you feel weak?” London Trans+ Pride 2024
+title: '"Look around you — do you feel weak?" London Trans+ Pride 2024'
 date: 2024-07-29T10:00:00.000Z
 tags:
   - life
-heroimage:
+heroimage: /blog/images/testimage.png
 ---
 
 CW: discrimination, transphobia, self-harm, assault

@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbfaf8, #16171a);
+  --fg: light-dark(#1d1d1f, #d9d9dc);
+  --muted: light-dark(#5c5c63, #9a9aa3);
+  --link: light-dark(#0b57d0, #8ab4ff);
+  --measure: 65ch;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font:
+    clamp(1.0625rem, 1rem + 0.3vw, 1.25rem) / 1.65 Charter,
+    "Bitstream Charter",
+    "Sitka Text",
+    Cambria,
+    serif;
+}
+
+.prose {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 2rem);
+}
+
+.prose p {
+  margin-block: 0 1.15em;
+  text-wrap: pretty;
+}
+.prose :is(h2, h3) {
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-block: 2em 0.5em;
+  text-wrap: balance;
+  scroll-margin-top: 1.5rem;
+}
+.prose a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.07em;
+}
+.prose pre {
+  overflow-x: auto;
+  font-size: 0.875em;
+  line-height: 1.5;
+  padding: 1rem;
+  border-radius: 6px;
+}
+.prose img {
+  max-width: 100%;
+  height: auto;
+}
+.prose figcaption {
+  color: var(--muted);
+  font-size: 0.875em;
+}
